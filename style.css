@@ -1,0 +1,63 @@
+/* a:link{ 
+color: rgb(220, 15, 15);
+ 
+}
+ */
+
+/* a:visited{ 
+      color: green;
+
+ */
+
+/* a:active{ 
+      color: yellow;
+
+}
+       */
+
+/* a:hover{ 
+    color: blueviolet
+}
+ */
+ /* button :hover{ 
+       background-color: rgb(77, 73, 73);
+}
+        */
+ /* input:focus{ 
+    background-color: rgb(254, 120, 142);
+}
+     */
+
+/* --Attribute Selector */
+/* .para[class]{ 
+background-color:rgb(188, 80, 80)
+
+}
+
+p[class~="dog"]{
+        background-color: aqua;
+}
+
+p[class~="cat"]{
+       background-color: rgb(240, 90, 187)
+}
+p[id^="1"]{
+    color: purple;
+}
+p[class*="go"]{
+      background-color: rgb(119, 119, 225);
+}
+p[id$="good"]{
+   font: size 30px;;
+ } */
+  /*-------- BOX DIMENSION -------- */
+.card-01 {
+       background-color: rgb(206, 91, 91);
+       width: 200px;
+       height: 200px;
+}
+.card-02{
+       background-color: rgb(75, 207, 207);
+      width: 200px;
+      height: 200px;
+}
